@@ -39,7 +39,7 @@ jobs:
       - name: Test CI selection and repository security administration
         if: matrix.node == 24
         run: python3 -m unittest discover -s tests -p 'test_*.py'
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.version }}
           package-manager-cache: false
@@ -70,7 +70,7 @@ jobs:
       - name: Check changed files and whitespace
         id: changes
         run: python3 scripts/ci-changes.py
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           package-manager-cache: false
